@@ -7,7 +7,7 @@ from docx.shared import Inches, Pt, RGBColor
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 
-ROOT = Path('/Users/vnalwar/work/law/law-study-notes')
+ROOT = Path(__file__).resolve().parents[1]
 JOURNAL = ROOT / 'Academics/Law/SPPU/LLB - II/Semester - III/Professional Ethics and Contempt of Court Law/Journal'
 SOURCE = JOURNAL / 'Professional_Ethics_and_Contempt_Law_Journal_Draft.md'
 OUTPUT = JOURNAL / 'Professional_Ethics_and_Contempt_Law_Journal_2026-2027.docx'
@@ -212,6 +212,6 @@ while i < len(lines):
 
 doc.core_properties.title = 'Journal for Practical Training - Professional Ethics and Contempt of Court Law'
 doc.core_properties.subject = 'LLB-II Semester III, Academic Year 2026-2027'
-doc.core_properties.author = 'Vikas Nalwar'
+doc.core_properties.author = 'Student'
 doc.save(OUTPUT)
 print(OUTPUT)

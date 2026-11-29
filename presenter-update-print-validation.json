@@ -76,8 +76,8 @@
     "passed": true,
     "slideCount": 7,
     "sha256": "17bef683725d2a52403e6a450ca373002437bbffbe142b420e8f138dc915dfcf",
-    "runtimeNodeModules": "/Users/vnalwar/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules",
-    "nodeExecutable": "/Users/vnalwar/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node"
+    "runtimeNodeModules": "~/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules",
+    "nodeExecutable": "~/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node"
   },
   "nativeTableArithmetic": {
     "performed": true,
