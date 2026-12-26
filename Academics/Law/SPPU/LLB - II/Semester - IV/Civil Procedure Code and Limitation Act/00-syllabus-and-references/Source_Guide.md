@@ -1,6 +1,6 @@
 # 📚 LCC 0801 - Source Guide
 
-## Statutes and rules
+## 📖 Statutes and rules
 
 - [CPC and First Schedule](https://www.indiacode.nic.in/bitstream/123456789/2191/1/aA1908-05.pdf) · Read the sections with the First Schedule. The [supplied CPC text](references/THE%20CODE%20OF%20CIVIL%20PROCEDURE%2C%201908.pdf) ends at section 158 and includes historical State material.
 - [Limitation Act, 1963](https://www.indiacode.nic.in/bitstream/123456789/1565/5/A1963-36.pdf) · [THE INDIAN LIMITATION ACT](references/THE%20INDIAN%20LIMITATION%20ACT.pdf) · The three local copies yield identical extracted text. Study the provisions outside the Schedule for this syllabus.
@@ -9,7 +9,7 @@
 
 The Maharashtra edition hosted by the Bombay High Court includes the First Schedule and reflects amendments through 23 January 2015. For section 9A, read the later State amendment and transitional provisions. [CPC text](https://bombayhighcourt.gov.in/bhc/libweb/legislation/acts/1908.05.pdf) · [2018 amendment](https://cdnbbsr.s3waas.gov.in/s36a4cbdaedcbda0fa8ddc7ea32073c475/uploads/2025/02/202502111488943319.pdf)
 
-## Module reading plan
+## 📚 Module reading plan
 
 | Module | Local reading | What to extract |
 |---|---|---|
@@ -23,7 +23,7 @@ The Maharashtra edition hosted by the Bombay High Court includes the First Sched
 
 Page links use PDF viewer numbers and may lead to a contents page. The LawStories full guide supplies case discussions across modules. The academy compilation includes judgment extracts. The study and exam guides follow other courses, so their paper patterns and predictions do not determine SPPU requirements.
 
-## External readings
+## 🔗 External readings
 
 The [original list](references/links.txt) includes seven short links. These are the resolved destinations, grouped by topic.
 
@@ -33,7 +33,7 @@ The [original list](references/links.txt) includes seven short links. These are 
 - **Suit sequence** — [Stages of a civil suit](https://advkumail.com/stages-of-a-civil-suits-in-india/).
 - **Supplementary links only** — [Frame of suits](https://www.scribd.com/document/880553949/Frame-of-Suits-and-Its-Essentials) and [18 stages](https://www.scribd.com/document/392813561/18-Stages-of-Civil-Suit-as-Per-Civil-Procedure-Code). Access may depend on the provider. No rule depends on these pages.
 
-## Reading cautions
+## 📌 Reading cautions
 
 1. The supplied 5_Civil_Procedure_Code.pdf has no usable extracted text. The unfinished download was excluded.
 2. The syllabus groups foreign-party and public-interest topics together. Read sections 83–87B for foreign parties and 91–93 for public matters.

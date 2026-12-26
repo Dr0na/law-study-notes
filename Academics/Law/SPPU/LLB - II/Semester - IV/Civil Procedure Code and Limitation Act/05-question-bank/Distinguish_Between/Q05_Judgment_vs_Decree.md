@@ -1,4 +1,4 @@
-### Q5. Distinguish between judgment and decree.
+# 📊 Q5 · Distinguish between judgment and decree.
 
 | Basis | Judgment | Decree |
 |---|---|---|
@@ -8,4 +8,8 @@
 | Stage | Explains the determination | May be preliminary, final or partly both |
 | Use | Analyse reasoning for appeal | Identify executable directions |
 
-**Application** — Section 47 keeps satisfaction disputes in execution. Section 60 protects exempt assets. Rule 64 limits the extent of sale.
+> 🔎 **Application**
+>
+> The judgment explains why the court credited a payment of ₹60,000 against a price of ₹90,000. The decree directs payment of the outstanding ₹30,000. The executing court uses that direction to determine what remains payable.
+
+[Question bank](../README.md) · [Comparison tables](../../03-visual-aids/Comparison_Tables/Comparison_Tables_Civil_Procedure.md)

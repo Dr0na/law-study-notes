@@ -18,11 +18,17 @@ Read the plaint alone for a facial bar. Confirm service, classify the defence an
 | Proof and hearing | Orders XVI, XVIII and XIX | An affidavit should distinguish knowledge from permissible statements of belief in interlocutory matters. |
 | Adjournments and commissions | Order XVII, sections 75–78 and Order XXVI | Commissions can record evidence, inspect a boundary, examine accounts, conduct scientific investigation or assist partition. |
 
-> **Remember** — Return concerns forum. Rejection is a deemed decree. Rule 7 precedes an ex parte decree. Rule 13 follows it.
+> 📌 **Remember**
+>
+> Return concerns forum. Rejection is a deemed decree. Rule 7 precedes an ex parte decree. Rule 13 follows it.
 
-**Test yourself** — Can a missing written statement alone establish title?
+**📝 Self-test**
 
-No automatic decree follows. The court must examine whether the pleaded facts and necessary proof support relief.
+Can a missing written statement alone establish title?
+
+> **Answer**
+>
+> No automatic decree follows. The court must examine whether the pleaded facts and necessary proof support relief.
 
 ---
 
@@ -40,11 +46,17 @@ Separate protection during suit, reasons, operative relief and execution. Select
 | Attachment and third parties | Sections 60–64, Order XXI Rules 41–58 | Examine agricultural produce protections, dwelling safeguards and competing attachments. |
 | Sale and satisfaction | Sections 65–67, Order XXI Rules 64–94 and 97–103 | Once sale becomes absolute, section 65 relates title back to sale. |
 
-> **Remember** — Section 47 keeps satisfaction disputes in execution. Section 60 protects exempt assets. Rule 64 limits the extent of sale.
+> 📌 **Remember**
+>
+> Section 47 keeps satisfaction disputes in execution. Section 60 protects exempt assets. Rule 64 limits the extent of sale.
 
-**Test yourself** — What if the debtor proves part payment?
+**📝 Self-test**
 
-Determine recognition of the payment under Order XXI Rules 1–2, including certification where required, and calculate the enforceable balance.
+What if the debtor proves part payment?
+
+> **Answer**
+>
+> Determine recognition of the payment under Order XXI Rules 1–2, including certification where required, and calculate the enforceable balance.
 
 ---
 
@@ -63,11 +75,17 @@ Check defendant status, standing, notice, leave, representation and form of suit
 | Interpleader | Section 88 and Order XXXV | A warehouse receiving competing ownership demands can seek discharge after deposit. |
 | Summary suits | Order XXXVII Rules 1–4 | After appearance the plaintiff serves summons for judgment. |
 
-> **Remember** — Two months under section 80 and three months under section 82 serve different functions. Order XXXVII uses two separate ten-day stages.
+> 📌 **Remember**
+>
+> Two months under section 80 and three months under section 82 serve different functions. Order XXXVII uses two separate ten-day stages.
 
-**Test yourself** — Who acts for a child on each side?
+**📝 Self-test**
 
-A next friend brings the claim. A court-appointed guardian for the suit protects the defendant.
+Who acts for a child on each side?
+
+> **Answer**
+>
+> A next friend brings the claim. A court-appointed guardian for the suit protects the defendant.
 
 ---
 
@@ -85,8 +103,14 @@ Name the decision first. Identify forum, statutory gateway, scope, relief and an
 | Review | Section 114 and Order XLVII Rule 1 | An obvious overlooked entry may warrant review. |
 | Revision | Section 115 | Revision is not a rehearing of disputed evidence. |
 
-> **Remember** — Section 96 covers original decrees. Section 100 needs a substantial legal question. Section 104 and Order XLIII cover listed orders.
+> 📌 **Remember**
+>
+> Section 96 covers original decrees. Section 100 needs a substantial legal question. Section 104 and Order XLIII cover listed orders.
 
-**Test yourself** — Can a party avoid a missed appeal by asking for review?
+**📝 Self-test**
 
-No general rehearing is available. Identify a distinct Order XLVII ground and deal with limitation.
+Can a party avoid a missed appeal by asking for review?
+
+> **Answer**
+>
+> No general rehearing is available. Identify a distinct Order XLVII ground and deal with limitation.

@@ -16,4 +16,6 @@
 
 Cover the table. Write the procedure for an unpaid invoice, an absent defendant and a decree under challenge. Circle each point where the court needs evidence before it can act.
 
-**Frequent mix-ups** — Section 10 stays trial. Section 11 bars retrial. Section 47 concerns execution disputes. CPC section 5 and Limitation Act section 5 do different work. Always name the Act.
+> 📌 **Frequent mix-ups**
+>
+> Section 10 stays trial. Section 11 bars retrial. Section 47 concerns execution disputes. CPC section 5 and Limitation Act section 5 do different work. Always name the Act.

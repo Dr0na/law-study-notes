@@ -2,6 +2,8 @@
 
 Use these for the ordinary route. For exceptions read the corresponding module.
 
+---
+
 ## Life of an ordinary civil suit
 
 ```mermaid
@@ -19,6 +21,8 @@ J --> K[Execution unless stayed or satisfied]
 J --> L[Check appeal route separately]
 ```
 
+---
+
 ## Scrutiny of a plaint
 
 ```mermaid
@@ -32,6 +36,8 @@ E -->|Default after opportunity| F[Reject with reasons]
 C -->|No cause disclosed or apparent legal bar| F
 F --> G[Deemed decree: examine first appeal]
 ```
+
+---
 
 ## Limitation calculation
 
@@ -51,6 +57,8 @@ I -->|No| K[Apply statutory bar unless another saving applies]
 H -->|No| L[Proceed on merits]
 ```
 
+---
+
 ## Default of appearance
 
 ```mermaid
@@ -65,6 +73,8 @@ G -->|No| H[Consider stage and Order IX Rule 7]
 G -->|Yes| I[Compare Rule 13 and section 96 subsection 2]
 ```
 
+---
+
 ## Execution of a decree
 
 ```mermaid
@@ -78,6 +88,8 @@ E --> G[Attachment and third-party objections]
 G --> H[Sale only to extent necessary]
 H --> I[Confirm, distribute and record satisfaction]
 ```
+
+---
 
 ## Appeal classification
 
