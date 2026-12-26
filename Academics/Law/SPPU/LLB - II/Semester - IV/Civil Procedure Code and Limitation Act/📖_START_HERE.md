@@ -16,6 +16,10 @@ A Pune supplier delivers equipment. The buyer says it failed inspection. The inv
 
 ---
 
+## 🎯 April 2027 exam preparation
+
+Use the [April 2027 question guide](05-question-bank/April_2027_High_Probability_QA.md) to prioritise revision and practise the 70-mark paper.
+
 ## Revision · Choose the time available
 
 - **20 minutes** — Rebuild the [one-page recall sheet](07-quick-revision/All_Mnemonics_One_Page.md) and trace one [flowchart](03-visual-aids/Flowcharts/Flowcharts_Civil_Procedure.md).

@@ -9,6 +9,10 @@ Follow one dispute from the choice of court to recovery under a decree. Each mod
 
 ---
 
+## 🎯 April 2027 exam preparation
+
+The question bank includes a 70-mark practice paper, 13 priority questions with model answers grouped by marks. [Open the April 2027 guide](05-question-bank/April_2027_High_Probability_QA.md)
+
 ## 💡 Learn by example
 
 [The Missing ₹12,000](09-practice-worksheets/Worked_Civil_Suit.md) follows a disputed payment from the first invoice to the final decree. Each module develops the statutory principles through legal illustrations and discusses the relevant judgments alongside the rules they interpret.
