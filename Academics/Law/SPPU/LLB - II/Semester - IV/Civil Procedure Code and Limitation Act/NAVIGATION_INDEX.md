@@ -61,6 +61,8 @@ Practice answers grouped by marks and distinctions.
 
 [Open the question bank with full question text](05-question-bank/README.md)
 
+[April 2027 priority questions by marks](05-question-bank/April_2027_High_Probability_QA.md)
+
 ### 5 marks
 
 - [Q01 · Scheme of CPC](05-question-bank/5_Marks/Q01_Scheme_of_CPC.md)
@@ -70,6 +72,10 @@ Practice answers grouped by marks and distinctions.
 - [Q05 · Temporary Injunction](05-question-bank/5_Marks/Q05_Temporary_Injunction.md)
 - [Q06 · Interpleader](05-question-bank/5_Marks/Q06_Interpleader.md)
 - [Q07 · Review](05-question-bank/5_Marks/Q07_Review.md)
+- [Q08 Res Judicata](05-question-bank/5_Marks/Q08_Res_Judicata.md) · **April 2027**
+- [Q09 Notice under Section 80](05-question-bank/5_Marks/Q09_Notice_under_Section_80.md) · **April 2027**
+- [Q10 Judgment and Decree](05-question-bank/5_Marks/Q10_Judgment_and_Decree.md) · **April 2027**
+- [Q11 Inherent Powers](05-question-bank/5_Marks/Q11_Inherent_Powers.md) · **April 2027**
 
 ### 10 marks
 
@@ -78,6 +84,11 @@ Practice answers grouped by marks and distinctions.
 - [Q03 · Return, rejection and default](05-question-bank/10_Marks/Q03_Return_Rejection_and_Default.md)
 - [Q04 · Public Nuisance](05-question-bank/10_Marks/Q04_Public_Nuisance.md)
 - [Q05 · First Appeal](05-question-bank/10_Marks/Q05_First_Appeal.md)
+- [Q06 Appointment and Duties of Receiver](05-question-bank/10_Marks/Q06_Appointment_and_Duties_of_Receiver.md) · **April 2027**
+- [Q07 Reference and Review](05-question-bank/10_Marks/Q07_Reference_and_Review.md) · **April 2027**
+- [Q08 Written Statement and Default](05-question-bank/10_Marks/Q08_Written_Statement_and_Default.md) · **April 2027**
+- [Q09 Execution Procedure and Modes](05-question-bank/10_Marks/Q09_Execution_Procedure_and_Modes.md) · **April 2027**
+- [Q10 Adjournments and Commissions](05-question-bank/10_Marks/Q10_Adjournments_and_Commissions.md) · **April 2027**
 
 ### 15 marks
 
@@ -86,6 +97,10 @@ Practice answers grouped by marks and distinctions.
 - [Q03 · Contested Trial](05-question-bank/15_Marks/Q03_Contested_Trial.md)
 - [Q04 · Execution of Money Decree](05-question-bank/15_Marks/Q04_Execution_of_Money_Decree.md)
 - [Q05 · Choice of Remedy](05-question-bank/15_Marks/Q05_Choice_of_Remedy.md)
+- [Q06 Temporary and Perpetual Injunctions](05-question-bank/15_Marks/Q06_Temporary_and_Perpetual_Injunctions.md) · **April 2027**
+- [Q07 Civil Jurisdiction and Place of Suing](05-question-bank/15_Marks/Q07_Civil_Jurisdiction_and_Place_of_Suing.md) · **April 2027**
+- [Q08 Limitation and Condonation](05-question-bank/15_Marks/Q08_Limitation_and_Condonation.md) · **April 2027**
+- [Q09 Appeals and Revision](05-question-bank/15_Marks/Q09_Appeals_and_Revision.md) · **April 2027**
 
 ### Distinguish between
 
@@ -125,7 +140,9 @@ Answer templates with worked examples.
 
 ## ✅ 09-practice-worksheets
 
-70-mark practice paper and marking guide.
+70-mark practice papers and marking guide.
+
+- [April 2027 practice paper](09-practice-worksheets/April_2027_Practice_Paper.md)
 
 - [✅ Self Assessment - Marking Guide](09-practice-worksheets/Marking_Guide.md)
 - [📝 Self Assessment Test - LCC 0801](09-practice-worksheets/Self_Assessment_Test.md)
