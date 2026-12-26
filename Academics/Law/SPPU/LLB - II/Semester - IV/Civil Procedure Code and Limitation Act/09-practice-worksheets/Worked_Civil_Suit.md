@@ -12,7 +12,9 @@
 | 16 June | Leena pays ₹18,000. Both sides agree on this. | Bank entry |
 | 18 June | Leena says she paid the remaining ₹12,000. Ravi says the transfer went to another seller. | Transfer confirmation and beneficiary details |
 
-**Before reading on** — Which fact decides whether Ravi should recover anything? Cover the last row and check how many facts still need proof.
+> 📝 **Before reading on**
+>
+> Which fact decides whether Ravi should recover anything? Cover the last row and check how many facts still need proof.
 
 ---
 
@@ -28,6 +30,8 @@ Ravi is the plaintiff. He asks the court for relief. Write the material facts in
 
 **Why only ₹12,000?** The plaint must give credit for the admitted payment. The signed receipt supports delivery. It does not prove that the later transfer went to Ravi.
 
+---
+
 ## 3. Draft the written statement · Order VIII
 
 Leena is the defendant. An effective reply tells the judge exactly where the stories differ.
@@ -36,28 +40,44 @@ Leena is the defendant. An effective reply tells the judge exactly where the sto
 
 Compare this with “I deny everything.” A blanket denial leaves the reader guessing about which facts require evidence.
 
+---
+
 ## 4. Frame issues · Order XIV
 
 1. Did the transfer of 18 June discharge the balance due on invoice 17?
 2. What amount, if any, should Ravi receive, and who should pay costs?
 
-**Evidence exercise** — Match the beneficiary account with the payment instructions. A transfer screenshot shows that money moved. It may not show that the correct person received it. Ask for the transaction reference, bank confirmation and any instruction authorising payment to a third party.
+> 🔎 **Evidence exercise**
+>
+> Match the beneficiary account with the payment instructions. A transfer screenshot shows that money moved. It may not show that the correct person received it. Ask for the transaction reference, bank confirmation and any instruction authorising payment to a third party.
+
+---
 
 ## 5. Write the finding, then the decree · Order XX
 
-**Finding A** — The account belongs to Ravi and the bank confirms credit. Leena has proved payment. Dismiss the price claim and decide costs.
+- **Finding A**
 
-**Finding B** — The account belongs to an unrelated trader. Ravi never directed Leena to pay that trader. On these assumptions the transfer did not discharge this debt.
+  The account belongs to Ravi and the bank confirms credit. Leena has proved payment. Dismiss the price claim and decide costs.
 
-**Illustrative operative wording for B** — The defendant shall pay the plaintiff ₹12,000. Each party shall bear its own costs.
+- **Finding B**
+
+  The account belongs to an unrelated trader. Ravi never directed Leena to pay that trader. On these assumptions the transfer did not discharge this debt.
+
+- **Illustrative operative wording for B**
+
+  The defendant shall pay the plaintiff ₹12,000. Each party shall bear its own costs.
 
 The finding explains why. The operative wording says what must happen.
+
+---
 
 ## 6. Enforce or challenge · Orders XXI and XLI
 
 Under finding B, assume Leena later pays ₹5,000 through court. With no other amount due, Ravi can pursue **₹7,000**. Identify the payment record, remaining balance and lawful mode of execution.
 
 Leena files a first appeal. Check whether the appellate court granted a stay. Filing the appeal alone does not stop execution.
+
+---
 
 ## 7. Change one fact
 

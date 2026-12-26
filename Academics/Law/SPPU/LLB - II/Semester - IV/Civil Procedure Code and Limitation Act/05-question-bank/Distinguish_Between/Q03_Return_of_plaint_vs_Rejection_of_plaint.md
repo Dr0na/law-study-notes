@@ -1,4 +1,4 @@
-### Q3. Distinguish between return of plaint and rejection of plaint.
+# 📊 Q3 · Distinguish between return of plaint and rejection of plaint.
 
 | Basis | Return of plaint | Rejection of plaint |
 |---|---|---|
@@ -8,4 +8,8 @@
 | Challenge | Order XLIII Rule 1(a), subject to Rule 10A | Ordinary decree appeal under section 96 |
 | Time | Check section 14 exclusion | Rule 13 cannot erase limitation |
 
-**Application** — Return concerns forum. Rejection is a deemed decree. Rule 7 precedes an ex parte decree. Rule 13 follows it.
+> 🔎 **Application**
+>
+> A claim for possession filed in the wrong district may require return under Rule 10. If the plaint itself discloses a statutory bar, Rule 11(d) may require rejection. The remedy against each decision depends on its classification.
+
+[Question bank](../README.md) · [Comparison tables](../../03-visual-aids/Comparison_Tables/Comparison_Tables_Civil_Procedure.md)

@@ -1,4 +1,4 @@
-### Q6. Distinguish between review and revision.
+# 📊 Q6 · Distinguish between review and revision.
 
 | Basis | Review | Revision |
 |---|---|---|
@@ -8,4 +8,8 @@
 | Appeal | Specified categories including appealable order where applicant has not appealed | No appeal lies |
 | Limit | No full rehearing | Final-disposal proviso restricts interlocutory intervention |
 
-**Application** — Section 96 covers original decrees. Section 100 needs a substantial legal question. Section 104 and Order XLIII cover listed orders.
+> 🔎 **Application**
+>
+> An obvious contradiction in a judgment may support review by the same court. A subordinate court’s refusal to exercise jurisdiction vested in it may support revision by the High Court if section 115 permits intervention.
+
+[Question bank](../README.md) · [Comparison tables](../../03-visual-aids/Comparison_Tables/Comparison_Tables_Civil_Procedure.md)

@@ -1,5 +1,7 @@
 # 📊 Civil Procedure - Comparison Tables
 
+---
+
 ## Adversarial vs Inquisitorial
 
 | Basis | Adversarial | Inquisitorial |
@@ -9,6 +11,8 @@
 | Judge | Controls fairness and identifies issues | Actively develops the record |
 | Limit | Indian civil judges may order discovery | Party participation may still be protected |
 | Illustration | Cross-examination on delivery | Official inquiry into the shipment |
+
+---
 
 ---
 
@@ -24,6 +28,8 @@
 
 ---
 
+---
+
 ## Return of plaint vs Rejection of plaint
 
 | Basis | Return of plaint | Rejection of plaint |
@@ -33,6 +39,8 @@
 | Result | Present in proper court | Deemed decree |
 | Challenge | Order XLIII Rule 1(a), subject to Rule 10A | Ordinary decree appeal under section 96 |
 | Time | Check section 14 exclusion | Rule 13 cannot erase limitation |
+
+---
 
 ---
 
@@ -48,6 +56,8 @@
 
 ---
 
+---
+
 ## Judgment vs Decree
 
 | Basis | Judgment | Decree |
@@ -57,6 +67,8 @@
 | Content | Issues, findings and reasoning | Rights and relief precisely stated |
 | Stage | Explains the determination | May be preliminary, final or partly both |
 | Use | Analyse reasoning for appeal | Identify executable directions |
+
+---
 
 ---
 

@@ -16,11 +16,17 @@ Locate the source of power, then its implementing rule. Ask whether a local or s
 | Adversarial and inquisitorial methods | Sections 30 and 89, Orders X and XIV | If the buyer admits delivery but claims payment, the judge can narrow the trial to payment and its legal effect. |
 | Fairness and procedural discipline | Sections 99, 148 and 151 | Ask whether a defect is curable, who suffered prejudice and what order would repair it. |
 
-> **Remember** — Section 96 creates the first appeal. Order XLI governs it. Section 151 cannot override an express restriction.
+> 📌 **Remember**
+>
+> Section 96 creates the first appeal. Order XLI governs it. Section 151 cannot override an express restriction.
 
-**Test yourself** — Why can a judge narrow issues in an adversarial system?
+**📝 Self-test**
 
-The parties supply contested facts. Order X lets the judge clarify them and Order XIV turns them into issues.
+Why can a judge narrow issues in an adversarial system?
+
+> **Answer**
+>
+> The parties supply contested facts. Order X lets the judge clarify them and Order XIV turns them into issues.
 
 ---
 
@@ -38,11 +44,17 @@ Test civil nature, subject matter, value and territory. Match parties and relief
 | Parallel and concluded proceedings | Sections 10–12 | Section 11 requires a competent prior adjudication heard and finally decided. |
 | Summons and disclosure | Sections 27–32, Orders V, XI and XVI | Section 30 permits discovery, production, admissions and proof by affidavit. |
 
-> **Remember** — Section 10 pauses trial. Section 11 closes a decided issue. Order II Rule 2 concerns splitting claims.
+> 📌 **Remember**
+>
+> Section 10 pauses trial. Section 11 closes a decided issue. Order II Rule 2 concerns splitting claims.
 
-**Test yourself** — What evidence best supports a plea of claim splitting?
+**📝 Self-test**
 
-Produce the earlier plaint and compare material facts, claims available then, relief actually sought and leave.
+What evidence best supports a plea of claim splitting?
+
+> **Answer**
+>
+> Produce the earlier plaint and compare material facts, claims available then, relief actually sought and leave.
 
 ---
 
@@ -61,8 +73,14 @@ Make a date chart. Mark accrual, any applicable disability, exclusions, renewal 
 | Fresh periods and new parties | Sections 18–24 | A continuing breach under section 22 differs from continuing damage following a completed wrong. |
 | Effect on rights and savings | Sections 25–32 | For this syllabus the Schedule is excluded. |
 
-> **Remember** — Section 4 moves filing to reopening. Section 5 permits limited condonation. Section 14 excludes time. Section 18 restarts it.
+> 📌 **Remember**
+>
+> Section 4 moves filing to reopening. Section 5 permits limited condonation. Section 14 excludes time. Section 18 restarts it.
 
-**Test yourself** — Can hospitalisation after accrual automatically stop the clock?
+**📝 Self-test**
 
-No. Section 9 generally keeps time running. For an eligible delayed appeal, examine section 5 separately.
+Can hospitalisation after accrual automatically stop the clock?
+
+> **Answer**
+>
+> No. Section 9 generally keeps time running. For an eligible delayed appeal, examine section 5 separately.

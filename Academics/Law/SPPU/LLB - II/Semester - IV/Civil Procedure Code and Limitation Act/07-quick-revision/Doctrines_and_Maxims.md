@@ -11,4 +11,6 @@
 | Vigilantibus non dormientibus jura subveniunt | The law assists the vigilant | Explain limitation, then test statutory exclusions and disability. |
 | Actus curiae neminem gravabit | An act of court should prejudice no one | Connect restoration after reversal to section 144 and identify the benefit received under the earlier decree. |
 
-**Practice** — A litigant raises a new defence after final judgment. Identify whether the defence was available earlier, whether it ought to have been pleaded and whether it depends on a genuinely later event.
+> 📝 **Practice**
+>
+> A litigant raises a new defence after final judgment. Identify whether the defence was available earlier, whether it ought to have been pleaded and whether it depends on a genuinely later event.

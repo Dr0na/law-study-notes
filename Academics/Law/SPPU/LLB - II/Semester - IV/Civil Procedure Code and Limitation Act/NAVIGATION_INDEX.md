@@ -4,7 +4,7 @@
 
 ---
 
-## 00-syllabus-and-references
+## 📚 00-syllabus-and-references
 
 Syllabus, topic checklist, local references and reading guide.
 
@@ -14,7 +14,7 @@ Syllabus, topic checklist, local references and reading guide.
 
 ---
 
-## 01-complete-notes
+## 📘 01-complete-notes
 
 Seven module notes with worked problems and case applications.
 
@@ -28,7 +28,7 @@ Seven module notes with worked problems and case applications.
 
 ---
 
-## 02-condensed-notes
+## 🗒️ 02-condensed-notes
 
 Two revision sheets for Modules 1–3 and 4–7.
 
@@ -37,7 +37,7 @@ Two revision sheets for Modules 1–3 and 4–7.
 
 ---
 
-## 03-visual-aids
+## 📊 03-visual-aids
 
 Six comparison tables and six Mermaid diagrams.
 
@@ -46,7 +46,7 @@ Six comparison tables and six Mermaid diagrams.
 
 ---
 
-## 04-case-laws
+## ⚖️ 04-case-laws
 
 Fourteen Supreme Court decisions with facts and exam use.
 
@@ -55,38 +55,50 @@ Fourteen Supreme Court decisions with facts and exam use.
 
 ---
 
-## 05-question-bank
+## 📝 05-question-bank
 
 Practice answers grouped by marks and distinctions.
 
-- [10 Marks · Q1. A buyer and seller sue in different cities over the same delivery. Explain the court’s approach.](05-question-bank/10_Marks/Q01_Forum_and_Parallel_Suits.md)
-- [10 Marks · Q2. Discuss amendment after trial begins and the opposing party’s safeguards.](05-question-bank/10_Marks/Q02_Amending_Pleadings.md)
-- [10 Marks · Q3. Distinguish the court’s response to the wrong forum, a legal bar and a missing defendant.](05-question-bank/10_Marks/Q03_Return_Rejection_and_Default.md)
-- [10 Marks · Q4. Residents seek immediate relief against a State authority for a public obstruction. Discuss maintainability.](05-question-bank/10_Marks/Q04_Public_Nuisance.md)
-- [10 Marks · Q5. Can the appellate court reverse without reasons and accept a document withheld at trial?](05-question-bank/10_Marks/Q05_First_Appeal.md)
-- [15 Marks · Q1. Explain how a court should test a proposed recovery suit before filing and identify the consequences of choosing the wrong forum.](05-question-bank/15_Marks/Q01_Institution_and_Forum.md)
-- [15 Marks · Q2. Explain the law of limitation using a suit pursued in the wrong court, a disputed acknowledgment and a request for condonation.](05-question-bank/15_Marks/Q02_Limitation_Problem.md)
-- [15 Marks · Q3. Trace a defended suit from service to the close of evidence, including the court’s powers to control delay.](05-question-bank/15_Marks/Q03_Contested_Trial.md)
-- [15 Marks · Q4. Explain execution of a money decree against a debtor with a bank deposit and land in another district.](05-question-bank/15_Marks/Q04_Execution_of_Money_Decree.md)
-- [15 Marks · Q5. Compare the remedies available after an adverse civil decision and explain why they cannot be used interchangeably.](05-question-bank/15_Marks/Q05_Choice_of_Remedy.md)
-- [5 Marks · Q1. How do the sections and Orders work together?](05-question-bank/5_Marks/Q01_Scheme_of_CPC.md)
-- [5 Marks · Q2. What is a necessary party? Explain the consequence of non-joinder.](05-question-bank/5_Marks/Q02_Necessary_Parties.md)
-- [5 Marks · Q3. When does an acknowledgment start fresh limitation?](05-question-bank/5_Marks/Q03_Acknowledgment.md)
-- [5 Marks · Q4. How does the court frame issues?](05-question-bank/5_Marks/Q04_Framing_Issues.md)
-- [5 Marks · Q5. State the tests for a temporary injunction.](05-question-bank/5_Marks/Q05_Temporary_Injunction.md)
-- [5 Marks · Q6. When may a stakeholder interplead?](05-question-bank/5_Marks/Q06_Interpleader.md)
-- [5 Marks · Q7. What is an error apparent for review?](05-question-bank/5_Marks/Q07_Review.md)
-- [Distinguish Between · Q1. Distinguish between adversarial and inquisitorial.](05-question-bank/Distinguish_Between/Q01_Adversarial_vs_Inquisitorial.md)
-- [Distinguish Between · Q2. Distinguish between res sub judice and res judicata.](05-question-bank/Distinguish_Between/Q02_Res_sub_judice_vs_Res_judicata.md)
-- [Distinguish Between · Q3. Distinguish between return of plaint and rejection of plaint.](05-question-bank/Distinguish_Between/Q03_Return_of_plaint_vs_Rejection_of_plaint.md)
-- [Distinguish Between · Q4. Distinguish between legal set-off and counterclaim.](05-question-bank/Distinguish_Between/Q04_Legal_set-off_vs_Counterclaim.md)
-- [Distinguish Between · Q5. Distinguish between judgment and decree.](05-question-bank/Distinguish_Between/Q05_Judgment_vs_Decree.md)
-- [Distinguish Between · Q6. Distinguish between review and revision.](05-question-bank/Distinguish_Between/Q06_Review_vs_Revision.md)
-- [📝 Civil Procedure - Practice Questions and Model Answers](05-question-bank/README.md)
+[Open the question bank with full question text](05-question-bank/README.md)
+
+### 5 marks
+
+- [Q01 · Scheme of CPC](05-question-bank/5_Marks/Q01_Scheme_of_CPC.md)
+- [Q02 · Necessary Parties](05-question-bank/5_Marks/Q02_Necessary_Parties.md)
+- [Q03 · Acknowledgment](05-question-bank/5_Marks/Q03_Acknowledgment.md)
+- [Q04 · Framing Issues](05-question-bank/5_Marks/Q04_Framing_Issues.md)
+- [Q05 · Temporary Injunction](05-question-bank/5_Marks/Q05_Temporary_Injunction.md)
+- [Q06 · Interpleader](05-question-bank/5_Marks/Q06_Interpleader.md)
+- [Q07 · Review](05-question-bank/5_Marks/Q07_Review.md)
+
+### 10 marks
+
+- [Q01 · Forum and Parallel Suits](05-question-bank/10_Marks/Q01_Forum_and_Parallel_Suits.md)
+- [Q02 · Amending Pleadings](05-question-bank/10_Marks/Q02_Amending_Pleadings.md)
+- [Q03 · Return, rejection and default](05-question-bank/10_Marks/Q03_Return_Rejection_and_Default.md)
+- [Q04 · Public Nuisance](05-question-bank/10_Marks/Q04_Public_Nuisance.md)
+- [Q05 · First Appeal](05-question-bank/10_Marks/Q05_First_Appeal.md)
+
+### 15 marks
+
+- [Q01 · Institution and Forum](05-question-bank/15_Marks/Q01_Institution_and_Forum.md)
+- [Q02 · Limitation Problem](05-question-bank/15_Marks/Q02_Limitation_Problem.md)
+- [Q03 · Contested Trial](05-question-bank/15_Marks/Q03_Contested_Trial.md)
+- [Q04 · Execution of Money Decree](05-question-bank/15_Marks/Q04_Execution_of_Money_Decree.md)
+- [Q05 · Choice of Remedy](05-question-bank/15_Marks/Q05_Choice_of_Remedy.md)
+
+### Distinguish between
+
+- [Q01 · Adversarial vs. Inquisitorial](05-question-bank/Distinguish_Between/Q01_Adversarial_vs_Inquisitorial.md)
+- [Q02 · Res sub judice vs. Res judicata](05-question-bank/Distinguish_Between/Q02_Res_sub_judice_vs_Res_judicata.md)
+- [Q03 · Return of plaint vs. Rejection of plaint](05-question-bank/Distinguish_Between/Q03_Return_of_plaint_vs_Rejection_of_plaint.md)
+- [Q04 · Legal set-off vs. Counterclaim](05-question-bank/Distinguish_Between/Q04_Legal_set-off_vs_Counterclaim.md)
+- [Q05 · Judgment vs. Decree](05-question-bank/Distinguish_Between/Q05_Judgment_vs_Decree.md)
+- [Q06 · Review vs. Revision](05-question-bank/Distinguish_Between/Q06_Review_vs_Revision.md)
 
 ---
 
-## 06-previous-papers
+## 📄 06-previous-papers
 
 Past-paper availability and source notes.
 
@@ -94,7 +106,7 @@ Past-paper availability and source notes.
 
 ---
 
-## 07-quick-revision
+## 🧠 07-quick-revision
 
 One-page mnemonics, doctrines and maxims.
 
@@ -103,7 +115,7 @@ One-page mnemonics, doctrines and maxims.
 
 ---
 
-## 08-exam-strategy
+## ✍️ 08-exam-strategy
 
 Answer templates with worked examples.
 
@@ -111,7 +123,7 @@ Answer templates with worked examples.
 
 ---
 
-## 09-practice-worksheets
+## ✅ 09-practice-worksheets
 
 70-mark practice paper and marking guide.
 
