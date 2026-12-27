@@ -1,10 +1,10 @@
-# Generate law study material (autonomous pack under `.temp/`)
+# Generate law study material
 
 Generate **comprehensive, exam-oriented** law study material using the rule:
 
 - **`.cursor/rules/autonomous-law-study-material-generator.mdc`**
 
-Follow that rule strictly for discovery, classification, knowledge-base merge, layer outputs, model answer formats, question bank structure, legal-accuracy discipline, deduplication, icons, and naming conventions.
+Read `docs/subject-pack-standards.md` and `docs/sppu-answer-writing-rules.md` first. Apply their student-facing standards throughout. Follow the Cursor rule for discovery, classification, knowledge-base merge, layer outputs, model answer formats, question bank structure, legal-accuracy discipline, deduplication, icons, and naming conventions.
 
 ## INPUT
 
@@ -25,63 +25,54 @@ Follow that rule strictly for discovery, classification, knowledge-base merge, l
 
 ### Step 3 — Generate navigation trio
 
-6. Create `README.md` (repository overview), `NAVIGATION_INDEX.md` (master index), and `📖_START_HERE.md` (study path guide) at the root of `.temp/{subject-slug}/`.
+6. Create `README.md` (repository overview), `NAVIGATION_INDEX.md` (master index), and `📖_START_HERE.md` (study path guide) at the root of the selected subject folder.
 
 ### Step 4 — Generate Layer 1: Complete Notes
 
 7. Create **one file per module/unit** in `01-complete-notes/`: `Module_NN_{Title}.md`.
 8. Each file: statutory provisions, definitions with section numbers, essential elements with counts, detailed explanations, case laws woven in, conclusions.
-9. **Embed mnemonics** (🧠) inline after every enumerable list (essentials, exceptions, rights, duties, grounds, classes). Use acronym-based or sentence-based mnemonics.
-10. **Embed Mermaid diagrams** (📐) inline for hierarchies, processes, decision trees, and classifications. At least 2 diagrams across the entire Layer 1.
+9. Use the standard module layout with a revision problem and solution.
+10. Place recall cues in the quick-revision sheet and Mermaid diagrams in the visual aids.
 
 ### Step 5 — Generate Layer 2: Condensed Notes
 
-11. Create **2-3 files** in `02-condensed-notes/` grouping modules logically.
-12. Bullet-point format: keywords, section tags, doctrines, case names, essential counts.
-13. **Include mnemonics** from Layer 1 for rapid recall.
+11. Group consecutive modules into revision guides.
+12. Use topic, provision and revision point tables.
+13. Include a self-test for each module.
 
 ### Step 6 — Generate Layer 3: Visual Aids
 
-14. Create **minimum 3 comparison tables** in `03-visual-aids/Comparison_Tables/`.
-15. Create **minimum 3 Mermaid flowchart/diagram files** in `03-visual-aids/Flowcharts/` (hierarchy trees, decision trees, process flows).
-16. Use emoji-headed table columns and exam tips below each table and diagram.
+14. Consolidate comparisons in `Comparison_Tables_<Subject>.md`.
+15. Consolidate Mermaid diagrams in `Flowcharts_<Subject>.md`.
+16. Use meaningful labels and show exceptions where they change the outcome.
 
 ### Step 7 — Generate Layer 4: Case Law Digests
 
 17. Create `04-case-laws/Module_Wise_Cases/Important_Cases_{Subject}.md`.
-18. Per case: Facts → Issue → Held → Principle → Exam Relevance. Aim for 1-2 cases per module.
+18. Use Facts and issue, Decision and Exam application. Include the landmark cases summary.
 
 ### Step 8 — Generate Layer 5: Question Bank (CRITICAL)
 
 19. Create **individual Q&A files** (one question + model answer per file) in:
-    - `05-question-bank/5_Marks/Q01_{Topic}.md` ... (minimum 5)
-    - `05-question-bank/10_Marks/Q01_{Topic}.md` ... (minimum 5)
-    - `05-question-bank/15_Marks/Q01_{Topic}.md` ... (minimum 5)
-    - `05-question-bank/Distinguish_Between/Q01_{A}_Vs_{B}.md` ... (minimum 5)
+    - `05-question-bank/5_Marks/Q01_{Topic}.md` ...
+    - `05-question-bank/10_Marks/Q01_{Topic}.md` ...
+    - `05-question-bank/15_Marks/Q01_{Topic}.md` ...
+    - `05-question-bank/Distinguish_Between/Q01_{A}_vs_{B}.md` ...
 20. Every question file MUST contain a **complete model answer** — not just the question.
-21. Follow the mark-specific model answer templates defined in the rule.
-22. Create `05-question-bank/Most_Probable_Questions_{Exam_Session}.md` with:
-    - Probability-ranked questions (🔴🟠🟡) across all mark levels.
-    - Links to each model answer file.
-    - Priority preparation order table.
-    - Inventory summary.
+21. Follow the marks templates and word targets in the shared standards.
+22. Use the session guide to link the selected answers by marks and explain the evidence behind each selection.
 
 ### Step 9 — Generate Layers 6-8: Revision, Strategy, Practice
 
-23. Create `07-quick-revision/Doctrines_and_Maxims.md`: maxims table, section checklists, essential counts, **consolidated mnemonics cheat sheet** (all mnemonics from the pack in one place).
+23. Create `07-quick-revision/Doctrines_and_Maxims.md`: maxims table, section checklists, essential counts, `07-quick-revision/All_Mnemonics_One_Page.md` for recall cues.
 24. Create `08-exam-strategy/Answer_Writing_Template.md`: answer scaffolds by mark level.
 25. Create `09-practice-worksheets/Self_Assessment_Test.md`: full mock paper.
 26. Create `06-previous-papers/README.md`: PYQ analysis or absence note.
 
 ### Step 10 — Final verification
 
-27. Verify the total file count meets the minimum targets:
-    - ≥ 1 complete note per module
-    - ≥ 5 Q&As per mark folder (5, 10, 15, Distinguish)
-    - ≥ 20 total Q&A files
-    - ≥ 3 flowchart/diagram files in `03-visual-aids/Flowcharts/`
-    - ≥ 1 mnemonic per module across the pack
-    - All 3 navigation files exist
+27. Verify the pack against the shared release checklist, including every answer’s word count and the paper totals.
+
 28. Update `NAVIGATION_INDEX.md` to link every generated file.
 
 ## Output quality (must satisfy)
@@ -105,7 +96,7 @@ Follow that rule strictly for discovery, classification, knowledge-base merge, l
 ## Reply checklist
 
 After generation, report:
-- 📂 Path to **`.temp/{subject-slug}/`**
+- 📂 Path to the selected subject folder
 - 📋 **Inventory**: what was classified (syllabus path, PYQ count if any, main acts/statutes)
 - 📊 **Module/unit count** and total files generated
 - 📝 **Question bank counts**: X files in 5_Marks, Y in 10_Marks, Z in 15_Marks, W in Distinguish_Between

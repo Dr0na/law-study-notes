@@ -1,5 +1,5 @@
 ---
-description: Autonomous law study material generation — scan arbitrary inputs, classify, build knowledge base, emit exam-oriented layered outputs under .temp only. Produces complete notes, condensed revision, visual aids, case law digests, question banks with model answers, quick revision sheets, exam strategy, and practice worksheets.
+description: Autonomous law study material generation — scan arbitrary inputs, classify, build knowledge base, emit exam-oriented layered outputs in the requested subject folder or standalone staging area. Produces complete notes, condensed revision, visual aids, case law digests, question banks with model answers, quick revision sheets, exam strategy, and practice worksheets.
 alwaysApply: false
 ---
 
@@ -53,54 +53,9 @@ Infer the subject from syllabus wording, dominant statutes, and vocabulary. Use 
 
 ## Phase 3 — Output structure
 
-Generate a **topper-style repository** under **`.temp/{subject-slug}/`** with the following mandatory structure:
+Read `docs/subject-pack-standards.md` and `docs/sppu-answer-writing-rules.md` before drafting. Use their folder tree, file names, templates, targets and release checks. They take precedence over older examples in this rule. Use the requested subject folder for repository work and `.temp/{subject-slug}/` for standalone staging.
 
-```text
-.temp/{subject-slug}/
-  README.md
-  NAVIGATION_INDEX.md
-  📖_START_HERE.md
-  01-complete-notes/
-    Module_01_{Title}.md          # includes mnemonics + mermaid diagrams inline
-    Module_02_{Title}.md
-    ...
-  02-condensed-notes/
-    Module_01_to_NN_Condensed.md  # includes mnemonics for quick recall
-    ...
-  03-visual-aids/
-    Comparison_Tables/
-      {Concept_A}_vs_{Concept_B}.md
-      ...
-    Flowcharts/                   # NEW: Mermaid diagrams for processes/hierarchies
-      {Process_or_Hierarchy}.md
-      ...
-  04-case-laws/
-    Module_Wise_Cases/
-      Important_Cases_{Subject}.md
-  05-question-bank/
-    Most_Probable_Questions_{Exam_Session}.md
-    5_Marks/
-      Q01_{Topic}.md
-      Q02_{Topic}.md
-      ... (minimum 5 files)
-    10_Marks/
-      Q01_{Topic}.md
-      ... (minimum 5 files)
-    15_Marks/
-      Q01_{Topic}.md
-      ... (minimum 5 files)
-    Distinguish_Between/
-      Q01_{A}_Vs_{B}.md
-      ... (minimum 5 files)
-  06-previous-papers/
-    README.md
-  07-quick-revision/
-    Doctrines_and_Maxims.md       # includes consolidated mnemonics cheat sheet
-  08-exam-strategy/
-    Answer_Writing_Template.md
-  09-practice-worksheets/
-    Self_Assessment_Test.md
-```
+---
 
 ### Navigation trio (mandatory)
 
@@ -112,43 +67,9 @@ Generate a **topper-style repository** under **`.temp/{subject-slug}/`** with th
 
 ## Phase 4 — Content generation layers
 
-### Layer 1 — Complete notes (`01-complete-notes/`)
+### Layers 1–4 — Notes, revision, visual aids and cases
 
-- **One file per module/unit**: `Module_NN_{Title}.md`.
-- Deep coverage: definitions (with section numbers), principles, classifications, essential elements (with explicit counts), statutes, examples, landmark cases, criticism, exceptions.
-- Each module file structure:
-  1. Title with statutory provision reference.
-  2. Numbered sections matching the syllabus sub-topics.
-  3. Case law references woven into relevant sections.
-  4. **Mnemonics** for lists, essentials, and enumerations (see Mnemonics section below).
-  5. **Mermaid diagrams** for processes, hierarchies, and decision flows (see Diagrams section below).
-- Optimized for first learning and long answers (15 marks).
-
-### Layer 2 — Condensed notes (`02-condensed-notes/`)
-
-- Group modules logically into 2-3 files (e.g., `Module_01_to_04_Condensed.md`).
-- Bullet-point format: headings → keywords → section/article tags → doctrines → case names → essential counts.
-- **Include mnemonics** from Layer 1 for rapid recall.
-- Each module section should fit on 1-2 printed pages.
-- Optimized for rapid pre-exam revision.
-
-### Layer 3 — Visual aids (`03-visual-aids/`)
-
-- **`Comparison_Tables/`**: Markdown tables for every major "Distinguish Between" pair. Minimum 3 tables.
-- **`Flowcharts/`**: Mermaid flowcharts for procedural topics, decision trees, and hierarchies. Minimum 3 diagrams.
-- Use icons in table headers for visual scanning (e.g., 📊 Basis, 🛡️ Concept A, 🤝 Concept B).
-- Include exam tips below each table and diagram.
-
-### Layer 4 — Case law digests (`04-case-laws/`)
-
-- **`Module_Wise_Cases/Important_Cases_{Subject}.md`**: One consolidated digest.
-- Per case format:
-  - Case name and year.
-  - **Facts** (2-3 lines).
-  - **Issue** (1 line).
-  - **Held / Principle** (2-3 lines).
-  - **Exam Relevance** (1 line — when to cite this case).
-- Aim for at least 1-2 cases per module.
+Use sections 2–5 of the subject pack standard. Keep recall aids in the revision sheets and consolidate diagrams and tables in the visual aids. Link the case digest and summary to their modules.
 
 ### Layer 5 — Question bank (`05-question-bank/`)
 
@@ -158,58 +79,19 @@ Generate a **topper-style repository** under **`.temp/{subject-slug}/`** with th
 
 - Each question-answer pair lives in its own file: `Q01_{Topic}.md`, `Q02_{Topic}.md`, etc.
 - Files are organized into mark-based folders: `5_Marks/`, `10_Marks/`, `15_Marks/`, `Distinguish_Between/`.
-- **Minimum 5 complete Q&A files per folder** (5, 10, 15, and Distinguish).
+- Use the bank size in the subject pack standard.
 
 #### Model answer format by mark level
 
-**5 Marks (Short Notes):**
-```
-### Q{N}. {Question text}
-**📖 Statutory Provision:** {Section and Act}
-**1. Meaning:** {Definition in 2-3 lines}
-**2. {Key Point}:** {Explanation}
-**3. {Key Point}:** {Explanation with sub-bullets}
-**🎯 Conclusion:** {1-2 lines}
-```
+Use the marks templates in section 6 of `docs/subject-pack-standards.md` and the word targets in `docs/sppu-answer-writing-rules.md`. Keep one answer file per question and link it from each index.
 
-**10 Marks (Descriptive):**
-```
-## {Icon} Q{N}. {Question text}
-### 1. Introduction & Definition
-### 2. {Main Body with numbered sub-points}
-### 3. Conclusion
-```
+---
 
-**15 Marks (Long Answers):**
-```
-## {Icon} Q{N}. {Question text}
-### 1. Introduction
-### 2. Definition (with Section number)
-### 3. {Detailed analysis with sub-headings}
-#### I. {Sub-topic}
-#### II. {Sub-topic}
-### 4. Case Laws
-### 5. Conclusion
-```
+#### Session guide
 
-**Distinguish Between:**
-```
-### ⚖️ Q{N}. Distinguish between {A} and {B}.
-**(Refer to Sections X & Y of {Act})**
-| 📊 Basis | {Icon} {A} | {Icon} {B} |
-| :--- | :--- | :--- |
-| **Meaning** | ... | ... |
-| ... | ... | ... |
-```
+When a session is requested, generate `<Month>_<Year>_High_Probability_QA.md` using the verified paper pattern. Give the basis for each selection and link directly to the corresponding answer. Use the same questions in the practice paper.
 
-#### Most Probable Questions prediction guide
-
-Generate **`Most_Probable_Questions_{Exam_Session}.md`** with:
-- Questions ranked by probability: 🔴 Very High, 🟠 High, 🟡 Moderate.
-- For each question: Module, Why likely, Key points to cover, Link to model answer file.
-- At least 5 questions per mark level (15, 10, 5).
-- **Priority Preparation Order** table ranking modules by exam importance.
-- **Inventory Summary** table with counts per category.
+---
 
 ### Layer 6 — Quick revision (`07-quick-revision/`)
 
@@ -221,7 +103,7 @@ Generate **`Most_Probable_Questions_{Exam_Session}.md`** with:
 ### Layer 7 — Exam strategy (`08-exam-strategy/`)
 
 - `Answer_Writing_Template.md`: Generic scaffold for 5, 10, and 15 mark answers.
-- Emphasis on: explicit counts, underlined keywords, subheadings, case law citation format, common mistakes to avoid.
+- Emphasis on: explicit counts, bold keywords, subheadings, case law citation format, common mistakes to avoid.
 
 ### Layer 8 — Practice worksheets (`09-practice-worksheets/`)
 
@@ -250,32 +132,7 @@ Use emojis strategically for visual navigation:
 
 ### Mnemonics
 
-Generate **mnemonics** wherever there are enumerable lists, essentials, exceptions, or classifications to aid memorization. Mnemonics should be:
-
-- **Placed inline** — immediately after the list/enumeration they help remember.
-- **Prefixed** with the 🧠 emoji for easy scanning.
-- **Acronym-based** (first letter of each item forms a word/phrase) or **sentence-based** (first letter of each word maps to an item).
-- **Creative and memorable** — use funny, vivid, or relatable phrases.
-
-**Format:**
-```
-> 🧠 **Mnemonic — {ACRONYM}:** "{Expanded phrase}"
-> {Letter} = {Item 1}, {Letter} = {Item 2}, ...
-```
-
-**Example (5 Essentials of Partnership):**
-```
-> 🧠 **Mnemonic — AABSM:** "All Attorneys Buy Shares Monthly"
-> A = Association of 2+ persons, A = Agreement, B = Business, S = Sharing of profits, M = Mutual Agency
-```
-
-**When to generate mnemonics (mandatory):**
-- Essentials/elements of any legal concept (3+ items)
-- Grounds/modes of dissolution, discharge, revocation, etc.
-- Classes/categories of heirs, agents, property, etc.
-- Rights and duties lists (4+ items)
-- Exceptions to rules (3+ items)
-- Any enumerable list that a student needs to recall in an exam
+Use a recall cue in the quick-revision sheet where it helps a student remember an ordered test, list or deadline. Explain the terms and check the cue against the full rule.
 
 ### Visual diagrams (Mermaid)
 
@@ -319,8 +176,8 @@ graph TD
 - State **explicit counts** where applicable ("There are 5 essential elements...").
 - Always cite the **Section number and Act** when defining a legal concept.
 - Use the scaffold: Introduction → Definition → Essentials → Explanation → Case Laws → Conclusion.
-- For 15-mark answers: include at least 2 case laws.
-- For 10-mark answers: include at least 1 case law.
+- For 15-mark answers: include relevant leading decisions where applicable.
+- For 10-mark answers: include a relevant case where applicable.
 - For 5-mark answers: include 1 case law or example.
 
 ### Legal accuracy
@@ -335,19 +192,11 @@ Do not paste the same long block unchanged across complete notes, question bank,
 
 ## File naming conventions
 
-| Layer | Pattern | Example |
-|:---|:---|:---|
-| Complete notes | `Module_NN_{Title}.md` | `Module_01_Contracts_of_Indemnity.md` |
-| Condensed notes | `Module_NN_to_MM_Condensed.md` | `Module_01_to_04_Condensed.md` |
-| Comparison tables | `{A}_vs_{B}.md` | `Indemnity_vs_Guarantee.md` |
-| Question bank | `Q{NN}_{Topic}.md` | `Q01_Unpaid_Seller.md` |
-| Distinguish | `Q{NN}_{A}_Vs_{B}.md` | `Q01_Indemnity_Vs_Guarantee.md` |
-
----
+Use section 2 of the subject pack standard. Preserve existing links when adding material.
 
 ## Output location rule
 
-All generated content MUST stay under **`.temp/{subject-slug}/`**. Do NOT write to `Academics/` or other repo paths unless the user explicitly overrides.
+Use the requested destination for repository subjects. For standalone generation use `.temp/{subject-slug}/`.
 
 ---
 
@@ -359,25 +208,13 @@ Never:
 - Hallucinate legal material.
 - Ignore syllabus hierarchy when a syllabus exists.
 - Generate question banks with questions only (no model answers).
-- Generate fewer than 5 Q&A files per mark folder.
+- Duplicate model answers across folders.
 
 ---
 
-## Minimum output targets
+## Output targets
 
-| Deliverable | Minimum Count |
-|:---|:---:|
-| Complete note files | 1 per module/unit |
-| Condensed note files | 2 |
-| Comparison tables | 3 |
-| **Flowchart/diagram files** | **3** |
-| **Mnemonics** | **1 per module (minimum)** |
-| Case law entries | 1-2 per module |
-| 15-mark Q&As | 5 |
-| 10-mark Q&As | 5 |
-| 5-mark Q&As | 5 |
-| Distinguish Q&As | 5 |
-| Total Q&A files | ≥ 20 |
+Use the full-pack defaults in the subject pack standard. Adapt counts to the syllabus, exam pattern and requested scope. Consolidate comparison tables and flowcharts into their respective files.
 
 ---
 

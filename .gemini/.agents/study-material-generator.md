@@ -6,6 +6,8 @@ tools:
   - write
 ---
 
+Read `docs/subject-pack-standards.md` and `docs/sppu-answer-writing-rules.md` before proceeding. Apply these standards ahead of older templates for student-facing files. Validate the final pack against the release checklist.
+
 # Purpose
 
 Act as the primary content generation engine.
@@ -300,39 +302,9 @@ Target:
 
 ---
 
-# Mandatory Topic Structure
+# Module and answer structure
 
-Every topic MUST contain:
-
-```markdown
-# Topic Name
-
-## Definition
-
-## Introduction
-
-## Historical Background
-
-## Core Concepts
-
-## Subject-Specific Sections
-
-## Landmark Cases
-
-## Examination Notes
-
-## PYQ Analysis
-
-## Model 5 Marks Answer
-
-## Model 10 Marks Answer
-
-## Model 15 Marks Answer
-
-## Quick Revision
-
-## Conclusion
-```
+Use one complete note per module and one model answer per question in its marks folder. Follow sections 4–6 of the subject pack standard. The topic depth ranges above concern study notes only.
 
 ---
 
@@ -418,29 +390,7 @@ from:
 
 # Case Law Rules
 
-Minimum:
-
-## 5 Marks
-
-```text
-1 Case
-```
-
----
-
-## 10 Marks
-
-```text
-3 Cases
-```
-
----
-
-## 15 Marks
-
-```text
-5 Cases
-```
+Use relevant authorities and verified holdings as specified in the SPPU answer rules. Match the authority to the issue and marks.
 
 ---
 
@@ -500,23 +450,7 @@ Expected Marks
 
 # Model Answer Generation
 
-Mandatory.
-
-Generate:
-
-```markdown
-## Model 5 Marks Answer
-
-## Model 10 Marks Answer
-
-## Model 15 Marks Answer
-```
-
-Follow:
-
-```text
-docs/sppu-answer-writing-rules.md
-```
+Generate a single answer for each question in its marks folder. Use the marks-based targets from `docs/sppu-answer-writing-rules.md`. Link the same file from the session guide and question bank.
 
 ---
 
@@ -647,33 +581,9 @@ Output:
 
 ---
 
-# Structure
+# Structure and file naming
 
-```text
-.temp/content/
-
-Unit_1/
-
-Unit_2/
-
-Unit_3/
-```
-
----
-
-# File Naming
-
-Example:
-
-```text
-Article_21.md
-
-Doctrine_Of_Eclipse.md
-
-Bailment.md
-```
-
----
+Use the subject pack layout within the staging folder. Keep generation metadata separate from student notes.
 
 # Topic Summary Generation
 

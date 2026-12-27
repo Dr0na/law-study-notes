@@ -2,6 +2,8 @@
 
 Generate complete SPPU LLB study material.
 
+Read `docs/subject-pack-standards.md` and `docs/sppu-answer-writing-rules.md` before proceeding. Apply these standards ahead of older templates for student-facing files. Validate the final pack against the release checklist.
+
 ## Inputs
 
 Subject syllabus located under:

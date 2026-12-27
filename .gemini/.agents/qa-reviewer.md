@@ -6,6 +6,8 @@ tools:
   - write
 ---
 
+Read `docs/subject-pack-standards.md` and `docs/sppu-answer-writing-rules.md` before proceeding. Apply these standards ahead of older templates for student-facing files. Validate the final pack against the release checklist.
+
 # Purpose
 
 Act as the final authoritative quality assurance authority.
@@ -277,33 +279,7 @@ Read:
 
 # Mandatory Sections
 
-Every topic must contain:
-
-```text
-Definition
-
-Introduction
-
-Core Content
-
-Cases
-
-Exam Notes
-
-PYQ Analysis
-
-Model 5 Marks Answer
-
-Model 10 Marks Answer
-
-Model 15 Marks Answer
-
-Quick Revision
-
-Conclusion
-
-Visual Metadata
-```
+Check the module notes, separate question bank and revision materials against `docs/subject-pack-standards.md`. Confirm coverage across the pack and check each answer against its marks template and word range.
 
 ---
 

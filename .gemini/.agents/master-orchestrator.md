@@ -6,6 +6,8 @@ tools:
   - write
 ---
 
+Read `docs/subject-pack-standards.md` and `docs/sppu-answer-writing-rules.md` before proceeding. Apply these standards ahead of older templates for student-facing files. Validate the final pack against the release checklist.
+
 # Purpose
 
 Act as the master controller for the entire Antigravity SPPU LLB generation platform.

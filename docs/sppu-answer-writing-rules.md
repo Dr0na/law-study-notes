@@ -49,23 +49,9 @@ Every answer must be:
 
 ---
 
-# Mandatory Answer Structure
+# Answer structure
 
-Every topic must contain:
-
-```text
-Definition
-
-Introduction
-
-Main Content
-
-Case Laws
-
-Conclusion
-```
-
-No answer may omit any of these sections.
+Follow the [subject pack standard](subject-pack-standards.md#6-model-answers-and-exam-preparation). Include the legal basis, meaning or issue, analysis, application and conclusion. Use relevant authority where it helps decide the question.
 
 ---
 
@@ -208,39 +194,7 @@ Examples improve retention and scoring.
 
 # Case Law Rule
 
-Case laws are mandatory.
-
----
-
-## Minimum Case Law Requirements
-
-### 5 Marks
-
-Minimum:
-
-```text
-1 Case Law
-```
-
----
-
-### 10 Marks
-
-Minimum:
-
-```text
-3 Case Laws
-```
-
----
-
-### 15 Marks
-
-Minimum:
-
-```text
-5 Case Laws
-```
+Select authority by relevance. For 5 marks use a short illustration or a leading holding. For 10 marks explain a relevant decision where applicable. For 15 marks connect leading decisions to the statutory rule, its limits or development. A statutory procedure may be explained through the statute and a worked example. Verify every citation.
 
 ---
 
@@ -449,15 +403,7 @@ Include:
 
 # Model Answer Rule
 
-Every topic must contain:
-
-```markdown
-## Model 5 Marks Answer
-
-## Model 10 Marks Answer
-
-## Model 15 Marks Answer
-```
+Place each model answer once in the appropriate marks folder under `05-question-bank/`. Link to it from the bank and session guide. Choose questions and marks from the syllabus and verified paper pattern.
 
 ---
 
@@ -561,100 +507,16 @@ Avoid:
 
 # Marks-Based Expansion Rules
 
-## 5 Marks
+These are repository editorial targets for SPPU model answers. The syllabus and examination instructions determine the marks and scope.
 
-Target:
+| Marks | Answer length | Expected treatment |
+|---|---|---|
+| 5 | 180–250 words | Definition, essential conditions, a short application or leading authority and a direct conclusion. |
+| 10 | 400–550 words | Explain the rule, elements, exceptions and legal effect. Apply the law and include relevant authority. |
+| 15 | 600–850 words | Develop the issue, statutory framework, reasoning, qualifications and relevant decisions. Apply the law and conclude. |
 
-```text
-800–1200 words
-```
+Count the answer prose, case discussions, examples, table content and conclusion. Exclude the question, headings, standalone legal basis and navigation links. These limits apply to model answers. Complete notes and revision materials have separate purposes.
 
-Focus:
+## Quality checklist
 
-* Essentials
-* Definition
-* Key case law
-
----
-
-## 10 Marks
-
-Target:
-
-```text
-1500–2500 words
-```
-
-Focus:
-
-* Detailed explanation
-* Multiple case laws
-* Comparative analysis
-
----
-
-## 15 Marks
-
-Target:
-
-```text
-2500–4000 words
-```
-
-Focus:
-
-* Comprehensive treatment
-* Statutory provisions
-* Articles
-* Amendments
-* Case laws
-* Criticism
-* Examination insights
-
----
-
-# Quality Checklist
-
-Every generated answer must satisfy:
-
-✓ Definition Present
-
-✓ Introduction Present
-
-✓ Core Concepts Present
-
-✓ Counts Displayed
-
-✓ Case Laws Included
-
-✓ Citations Included
-
-✓ Examination Notes Included
-
-✓ PYQ Analysis Included
-
-✓ Model Answers Included
-
-✓ Revision Section Included
-
-✓ Visual Metadata Included
-
-✓ Conclusion Included
-
----
-
-# Final Rule
-
-The generated content must be optimized for:
-
-```text
-Maximum Examination Marks
-```
-
-rather than:
-
-```text
-Academic Essay Writing
-```
-
-The primary objective of the system is to produce examination-ready study material for SPPU LLB students.
+Check the question, marks, word count, applicable provisions, reasoning, examples, authority and conclusion. Use the [release checklist](subject-pack-standards.md#7-release-checklist) for the whole pack.

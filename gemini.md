@@ -4,6 +4,12 @@ This document describes the structure, organization, and execution workflow of t
 
 ---
 
+## Study material generation
+
+Read @docs/subject-pack-standards.md and @docs/sppu-answer-writing-rules.md before planning or generating a subject. Apply the subject pack standard to all student-facing outputs. Use the current syllabus and user instructions for scope, destination and exam session. Review the completed pack against the standard before delivery.
+
+---
+
 ## 📂 Directory Layout
 
 The [.gemini/](file:///Users/vnalwar/work/law/law-study-notes/.gemini) directory houses the brains and rules of the generation system:
